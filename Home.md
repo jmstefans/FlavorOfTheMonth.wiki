@@ -1,3 +1,3 @@
 Welcome to the FlavorOfTheMonth wiki!
 
-Roadmap
+[Roadmap](https://github.com/jmstefans/FlavorOfTheMonth/wiki/Roadmap)
